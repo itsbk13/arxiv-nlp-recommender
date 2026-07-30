@@ -1,0 +1,7 @@
+streamlit
+scikit-learn
+nltk
+pandas
+numpy
+pdfplumber
+faiss-cpu
